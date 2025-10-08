@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import MainNavBar from '../components/MainNavBar';
+import MainNavBar from '../components/navBars/MainNavBar';
 
 interface LayoutProps {
   children: ReactNode;
@@ -7,9 +7,9 @@ interface LayoutProps {
 
 const Layout = ({ children }: LayoutProps) => {
   return (
-    <div className="w-full h-[100vh] bg-gradient-to-b from-blue-50 to-white">
+    <div className="w-full h-full">
       <MainNavBar />
-      {children}
+      <main className="pt-16">{children}</main>
     </div>
   );
 };
