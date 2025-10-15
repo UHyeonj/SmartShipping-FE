@@ -1,5 +1,6 @@
 import SchedulePortName from './SchedulePortName';
 import SchedulePortDetails from './SchedulePortDetails';
+import SchedulePortBerth from './SchedulePortBerth';
 import { portData } from '../../datas/scheduleDatas';
 
 const SchedulePorts = () => {
@@ -12,6 +13,7 @@ const SchedulePorts = () => {
       </div>
       <div className="mt-5 w-full h-[1px] bg-gray-200" />
       <SchedulePortDetails />
+      <SchedulePortBerth />
     </div>
   );
 };
